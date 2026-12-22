@@ -1,0 +1,28 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug/build output
+*.pdb
+*.ilk
+*.class
+
+# Editor and temporary files
+*~
+*.swp
+*.swo
+.temp
+.tempCodeRunnerFile.c
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local Git metadata should never be committed as project content
+.git/
